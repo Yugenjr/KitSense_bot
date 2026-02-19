@@ -1,0 +1,1149 @@
+{
+  "kits_by_id": {
+    "RX-101": {
+      "kit_id": "RX-101",
+      "order_ids": [
+        "ORD-3001",
+        "ORD-3001-A"
+      ],
+      "kit_name": "Line Follower Robot",
+      "age_group": "10-14",
+      "difficulty": "Beginner",
+      "stages": [
+        {
+          "stage_name": "Mechanical Assembly",
+          "technical_content": "Assemble chassis, mount motors with equal spacing, and secure wheel alignment to reduce drag and vibration.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect battery pack, motor driver, and sensors using the wiring map. Verify polarity and continuity before powering on.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Upload base firmware, run movement tests, and calibrate sensor thresholds for stable behavior in real environments.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "RX-101A": {
+      "kit_id": "RX-101A",
+      "order_ids": [
+        "ORD-3002",
+        "ORD-3002-A"
+      ],
+      "kit_name": "Line Follower Robot Pro",
+      "age_group": "11-15",
+      "difficulty": "Beginner",
+      "stages": [
+        {
+          "stage_name": "Mechanical Assembly",
+          "technical_content": "Assemble chassis, mount motors with equal spacing, and secure wheel alignment to reduce drag and vibration.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect battery pack, motor driver, and sensors using the wiring map. Verify polarity and continuity before powering on.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Upload base firmware, run movement tests, and calibrate sensor thresholds for stable behavior in real environments.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "RX-101B": {
+      "kit_id": "RX-101B",
+      "order_ids": [
+        "ORD-3003",
+        "ORD-3003-A"
+      ],
+      "kit_name": "Line Follower Robot Plus",
+      "age_group": "11-15",
+      "difficulty": "Intermediate",
+      "stages": [
+        {
+          "stage_name": "Mechanical Assembly",
+          "technical_content": "Assemble chassis, mount motors with equal spacing, and secure wheel alignment to reduce drag and vibration.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect battery pack, motor driver, and sensors using the wiring map. Verify polarity and continuity before powering on.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Upload base firmware, run movement tests, and calibrate sensor thresholds for stable behavior in real environments.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "RX-0101": {
+      "kit_id": "RX-0101",
+      "order_ids": [
+        "ORD-3004",
+        "ORD-3004-A"
+      ],
+      "kit_name": "Line Follower Robot Lite",
+      "age_group": "9-12",
+      "difficulty": "Beginner",
+      "stages": [
+        {
+          "stage_name": "Mechanical Assembly",
+          "technical_content": "Assemble chassis, mount motors with equal spacing, and secure wheel alignment to reduce drag and vibration.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect battery pack, motor driver, and sensors using the wiring map. Verify polarity and continuity before powering on.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Upload base firmware, run movement tests, and calibrate sensor thresholds for stable behavior in real environments.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "RX-202": {
+      "kit_id": "RX-202",
+      "order_ids": [
+        "ORD-3005",
+        "ORD-3005-A"
+      ],
+      "kit_name": "Obstacle Avoider Robot",
+      "age_group": "12-16",
+      "difficulty": "Intermediate",
+      "stages": [
+        {
+          "stage_name": "Mechanical Assembly",
+          "technical_content": "Assemble chassis, mount motors with equal spacing, and secure wheel alignment to reduce drag and vibration.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect battery pack, motor driver, and sensors using the wiring map. Verify polarity and continuity before powering on.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Upload base firmware, run movement tests, and calibrate sensor thresholds for stable behavior in real environments.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "RX-202X": {
+      "kit_id": "RX-202X",
+      "order_ids": [
+        "ORD-3006",
+        "ORD-3006-A"
+      ],
+      "kit_name": "Obstacle Avoider X",
+      "age_group": "13-17",
+      "difficulty": "Intermediate",
+      "stages": [
+        {
+          "stage_name": "Mechanical Assembly",
+          "technical_content": "Assemble chassis, mount motors with equal spacing, and secure wheel alignment to reduce drag and vibration.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect battery pack, motor driver, and sensors using the wiring map. Verify polarity and continuity before powering on.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Upload base firmware, run movement tests, and calibrate sensor thresholds for stable behavior in real environments.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "RX-303": {
+      "kit_id": "RX-303",
+      "order_ids": [
+        "ORD-3007",
+        "ORD-3007-A"
+      ],
+      "kit_name": "Bluetooth Controlled Rover",
+      "age_group": "12-16",
+      "difficulty": "Intermediate",
+      "stages": [
+        {
+          "stage_name": "Mechanical Assembly",
+          "technical_content": "Assemble chassis, mount motors with equal spacing, and secure wheel alignment to reduce drag and vibration.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect battery pack, motor driver, and sensors using the wiring map. Verify polarity and continuity before powering on.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Upload base firmware, run movement tests, and calibrate sensor thresholds for stable behavior in real environments.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "RX-304": {
+      "kit_id": "RX-304",
+      "order_ids": [
+        "ORD-3008",
+        "ORD-3008-A"
+      ],
+      "kit_name": "Wi-Fi Camera Rover",
+      "age_group": "13-17",
+      "difficulty": "Advanced",
+      "stages": [
+        {
+          "stage_name": "Mechanical Assembly",
+          "technical_content": "Assemble chassis, mount motors with equal spacing, and secure wheel alignment to reduce drag and vibration.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Wire camera module, Wi-Fi board, and motor controller; test video stream latency and power stability.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Upload base firmware, run movement tests, and calibrate sensor thresholds for stable behavior in real environments.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "RX-401": {
+      "kit_id": "RX-401",
+      "order_ids": [
+        "ORD-3009",
+        "ORD-3009-A"
+      ],
+      "kit_name": "Robotic Arm Builder",
+      "age_group": "13-17",
+      "difficulty": "Advanced",
+      "stages": [
+        {
+          "stage_name": "Joint Assembly",
+          "technical_content": "Assemble base, shoulder, elbow, and gripper joints; verify servo horn positions at neutral angle before fastening.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect battery pack, motor driver, and sensors using the wiring map. Verify polarity and continuity before powering on.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Calibrate servo ranges and gripping force, then run pick-and-place sequences to validate repeatability.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "RX-402": {
+      "kit_id": "RX-402",
+      "order_ids": [
+        "ORD-3010",
+        "ORD-3010-A"
+      ],
+      "kit_name": "Robotic Arm Precision Kit",
+      "age_group": "14-18",
+      "difficulty": "Advanced",
+      "stages": [
+        {
+          "stage_name": "Joint Assembly",
+          "technical_content": "Assemble base, shoulder, elbow, and gripper joints; verify servo horn positions at neutral angle before fastening.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect battery pack, motor driver, and sensors using the wiring map. Verify polarity and continuity before powering on.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Calibrate servo ranges and gripping force, then run pick-and-place sequences to validate repeatability.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "RX-501": {
+      "kit_id": "RX-501",
+      "order_ids": [
+        "ORD-3011",
+        "ORD-3011-A"
+      ],
+      "kit_name": "Maze Solver Bot",
+      "age_group": "12-16",
+      "difficulty": "Intermediate",
+      "stages": [
+        {
+          "stage_name": "Mechanical Assembly",
+          "technical_content": "Assemble chassis, mount motors with equal spacing, and secure wheel alignment to reduce drag and vibration.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect battery pack, motor driver, and sensors using the wiring map. Verify polarity and continuity before powering on.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Upload base firmware, run movement tests, and calibrate sensor thresholds for stable behavior in real environments.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "RX-601": {
+      "kit_id": "RX-601",
+      "order_ids": [
+        "ORD-3012",
+        "ORD-3012-A"
+      ],
+      "kit_name": "Solar Tracker Robot",
+      "age_group": "11-15",
+      "difficulty": "Intermediate",
+      "stages": [
+        {
+          "stage_name": "Mechanical Assembly",
+          "technical_content": "Assemble chassis, mount motors with equal spacing, and secure wheel alignment to reduce drag and vibration.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect solar panel regulator, battery buffer, and light sensors; validate charge current under different light conditions.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Upload base firmware, run movement tests, and calibrate sensor thresholds for stable behavior in real environments.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "RX-701": {
+      "kit_id": "RX-701",
+      "order_ids": [
+        "ORD-3013",
+        "ORD-3013-A"
+      ],
+      "kit_name": "Gesture Control Bot",
+      "age_group": "12-16",
+      "difficulty": "Advanced",
+      "stages": [
+        {
+          "stage_name": "Mechanical Assembly",
+          "technical_content": "Assemble chassis, mount motors with equal spacing, and secure wheel alignment to reduce drag and vibration.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect battery pack, motor driver, and sensors using the wiring map. Verify polarity and continuity before powering on.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Tune gesture recognition thresholds and map gestures to movement commands with debounce logic.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "RX-801": {
+      "kit_id": "RX-801",
+      "order_ids": [
+        "ORD-3014",
+        "ORD-3014-A"
+      ],
+      "kit_name": "Humanoid Balance Bot",
+      "age_group": "14-18",
+      "difficulty": "Advanced",
+      "stages": [
+        {
+          "stage_name": "Frame and Limb Assembly",
+          "technical_content": "Assemble chassis, mount motors with equal spacing, and secure wheel alignment to reduce drag and vibration.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect battery pack, motor driver, and sensors using the wiring map. Verify polarity and continuity before powering on.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Tune PID balance parameters and gyroscope offsets for stable standing and walking cycles.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "RX-901": {
+      "kit_id": "RX-901",
+      "order_ids": [
+        "ORD-3015",
+        "ORD-3015-A"
+      ],
+      "kit_name": "Autonomous Delivery Bot",
+      "age_group": "14-18",
+      "difficulty": "Advanced",
+      "stages": [
+        {
+          "stage_name": "Mechanical Assembly",
+          "technical_content": "Assemble chassis, mount motors with equal spacing, and secure wheel alignment to reduce drag and vibration.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect battery pack, motor driver, and sensors using the wiring map. Verify polarity and continuity before powering on.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Validate path-planning checkpoints and obstacle reroute behavior in a mapped indoor route.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "RB-110": {
+      "kit_id": "RB-110",
+      "order_ids": [
+        "ORD-3016",
+        "ORD-3016-A"
+      ],
+      "kit_name": "Beginner Buggy Bot",
+      "age_group": "8-12",
+      "difficulty": "Beginner",
+      "stages": [
+        {
+          "stage_name": "Mechanical Assembly",
+          "technical_content": "Assemble chassis, mount motors with equal spacing, and secure wheel alignment to reduce drag and vibration.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect battery pack, motor driver, and sensors using the wiring map. Verify polarity and continuity before powering on.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Upload base firmware, run movement tests, and calibrate sensor thresholds for stable behavior in real environments.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "RB-111": {
+      "kit_id": "RB-111",
+      "order_ids": [
+        "ORD-3017",
+        "ORD-3017-A"
+      ],
+      "kit_name": "Beginner Buggy Bot Plus",
+      "age_group": "8-12",
+      "difficulty": "Beginner",
+      "stages": [
+        {
+          "stage_name": "Mechanical Assembly",
+          "technical_content": "Assemble chassis, mount motors with equal spacing, and secure wheel alignment to reduce drag and vibration.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect battery pack, motor driver, and sensors using the wiring map. Verify polarity and continuity before powering on.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Upload base firmware, run movement tests, and calibrate sensor thresholds for stable behavior in real environments.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "RB-111A": {
+      "kit_id": "RB-111A",
+      "order_ids": [
+        "ORD-3018",
+        "ORD-3018-A"
+      ],
+      "kit_name": "Beginner Buggy Bot Smart",
+      "age_group": "9-13",
+      "difficulty": "Intermediate",
+      "stages": [
+        {
+          "stage_name": "Mechanical Assembly",
+          "technical_content": "Assemble chassis, mount motors with equal spacing, and secure wheel alignment to reduce drag and vibration.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect battery pack, motor driver, and sensors using the wiring map. Verify polarity and continuity before powering on.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Upload base firmware, run movement tests, and calibrate sensor thresholds for stable behavior in real environments.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "EDU-220": {
+      "kit_id": "EDU-220",
+      "order_ids": [
+        "ORD-3019",
+        "ORD-3019-A"
+      ],
+      "kit_name": "STEM Classroom Rover",
+      "age_group": "10-14",
+      "difficulty": "Beginner",
+      "stages": [
+        {
+          "stage_name": "Mechanical Assembly",
+          "technical_content": "Assemble chassis, mount motors with equal spacing, and secure wheel alignment to reduce drag and vibration.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect battery pack, motor driver, and sensors using the wiring map. Verify polarity and continuity before powering on.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Upload base firmware, run movement tests, and calibrate sensor thresholds for stable behavior in real environments.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    "EDU-221": {
+      "kit_id": "EDU-221",
+      "order_ids": [
+        "ORD-3020",
+        "ORD-3020-A"
+      ],
+      "kit_name": "STEM Classroom Rover AI",
+      "age_group": "12-16",
+      "difficulty": "Intermediate",
+      "stages": [
+        {
+          "stage_name": "Mechanical Assembly",
+          "technical_content": "Assemble chassis, mount motors with equal spacing, and secure wheel alignment to reduce drag and vibration.",
+          "story_explanation": "Think of building a strong robot body like building a race car that must stay balanced on every turn."
+        },
+        {
+          "stage_name": "Electronics Wiring",
+          "technical_content": "Connect battery pack, motor driver, and sensors using the wiring map. Verify polarity and continuity before powering on.",
+          "story_explanation": "Your robot's wires are like nerves sending signals so every part knows exactly what to do."
+        },
+        {
+          "stage_name": "Testing and Calibration",
+          "technical_content": "Upload base firmware, run movement tests, and calibrate sensor thresholds for stable behavior in real environments.",
+          "story_explanation": "Now your robot is in training camp, learning to react quickly and move confidently like a skilled explorer."
+        }
+      ]
+    },
+    {
+      "kit_id": "RX-203",
+      "order_ids": ["ORD-2301", "ORD-2302"],
+      "kit_name": "Light Follower Robot",
+      "age_group": "10-14",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Chassis Assembly", "content": "Assemble the base and attach wheels.", "story_card": "Your robot is a sun-chaser in a garden maze."},
+        {"name": "Light Sensor Wiring", "content": "Connect LDR sensors to the microcontroller.", "story_card": "The robot learns to follow the brightest path."}
+      ]
+    },
+    {
+      "kit_id": "RX-204",
+      "order_ids": ["ORD-2401", "ORD-2402"],
+      "kit_name": "Bluetooth Car",
+      "age_group": "13-17",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Bluetooth Module Setup", "content": "Install and pair the Bluetooth module.", "story_card": "Control your car with a secret agent's phone!"},
+        {"name": "App Control", "content": "Test the car using the mobile app.", "story_card": "Drive through a digital city with your phone."}
+      ]
+    },
+    {
+      "kit_id": "RX-205",
+      "order_ids": ["ORD-2501", "ORD-2502"],
+      "kit_name": "Voice Controlled Bot",
+      "age_group": "12-16",
+      "difficulty": "Advanced",
+      "stages": [
+        {"name": "Voice Module Integration", "content": "Connect the voice recognition module.", "story_card": "Your robot obeys your every command!"},
+        {"name": "Command Testing", "content": "Test different voice commands.", "story_card": "You are a robot commander in a sci-fi world."}
+      ]
+    },
+    {
+      "kit_id": "RX-206",
+      "order_ids": ["ORD-2601", "ORD-2602"],
+      "kit_name": "Maze Solver Bot",
+      "age_group": "11-15",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Maze Algorithm", "content": "Program the bot to solve mazes.", "story_card": "Your bot is a treasure hunter in a labyrinth."},
+        {"name": "Sensor Calibration", "content": "Calibrate sensors for accurate turns.", "story_card": "Fine-tune your explorer's senses."}
+      ]
+    },
+    {
+      "kit_id": "MOCK-001",
+      "order_ids": ["ORD-MOCK1", "ORD-MOCK2"],
+      "kit_name": "Mock Demo Kit",
+      "age_group": "8-12",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Mock Assembly", "content": "Snap together the mock parts as shown in the demo guide.", "story_card": "Pretend you are building a robot for a school science fair!"},
+        {"name": "Mock Programming", "content": "Use the demo code to make your mock robot move.", "story_card": "Your robot is performing in a talent show!"}
+      ]
+    },
+    {
+      "kit_id": "RX-207",
+      "order_ids": ["ORD-2701", "ORD-2702"],
+      "kit_name": "Wall Follower Bot",
+      "age_group": "12-16",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Wall Sensor Setup", "content": "Install side sensors to detect walls.", "story_card": "Your bot is exploring ancient castle corridors."},
+        {"name": "Path Correction", "content": "Program the bot to adjust its path along the wall.", "story_card": "The bot hugs the wall like a careful explorer."}
+      ]
+    },
+    {
+      "kit_id": "RX-208",
+      "order_ids": ["ORD-2801", "ORD-2802"],
+      "kit_name": "Color Sorter Machine",
+      "age_group": "10-14",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Color Sensor Calibration", "content": "Calibrate the color sensor for accuracy.", "story_card": "Your machine sorts candies by color at a festival."},
+        {"name": "Sorting Mechanism", "content": "Assemble the sorting arm and test with objects.", "story_card": "The arm moves like a tiny factory robot."}
+      ]
+    },
+    {
+      "kit_id": "RX-209",
+      "order_ids": ["ORD-2901", "ORD-2902"],
+      "kit_name": "Gesture Control Car",
+      "age_group": "13-17",
+      "difficulty": "Advanced",
+      "stages": [
+        {"name": "Gesture Module Setup", "content": "Connect and test the gesture sensor.", "story_card": "Control your car with a wave of your hand!"},
+        {"name": "Movement Programming", "content": "Program the car to respond to gestures.", "story_card": "The car moves like magic at your command."}
+      ]
+    },
+    {
+      "kit_id": "RX-210",
+      "order_ids": ["ORD-3001", "ORD-3002"],
+      "kit_name": "Solar Tracker",
+      "age_group": "11-15",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Solar Panel Mounting", "content": "Mount the solar panel and connect wires.", "story_card": "Your tracker follows the sun like a sunflower."},
+        {"name": "Light Sensor Logic", "content": "Program the tracker to follow light.", "story_card": "The robot is a sun-seeker in a garden."}
+      ]
+    },
+    {
+      "kit_id": "RX-211",
+      "order_ids": ["ORD-3101", "ORD-3102"],
+      "kit_name": "Bluetooth Speaker Kit",
+      "age_group": "14-18",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Speaker Assembly", "content": "Assemble the speaker and connect Bluetooth module.", "story_card": "Build your own music system!"},
+        {"name": "Sound Test", "content": "Test the speaker with your favorite song.", "story_card": "Your kit rocks the party!"}
+      ]
+    },
+    {
+      "kit_id": "RX-212",
+      "order_ids": ["ORD-3201", "ORD-3202"],
+      "kit_name": "Smart Plant Waterer",
+      "age_group": "10-14",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Moisture Sensor Setup", "content": "Install the soil moisture sensor.", "story_card": "Your plant sends you a message when thirsty!"},
+        {"name": "Pump Control", "content": "Wire up the water pump and test.", "story_card": "The plant gets a drink when it needs it."}
+      ]
+    },
+    {
+      "kit_id": "RX-213",
+      "order_ids": ["ORD-3301", "ORD-3302"],
+      "kit_name": "RFID Door Lock",
+      "age_group": "13-17",
+      "difficulty": "Advanced",
+      "stages": [
+        {"name": "RFID Module Wiring", "content": "Connect the RFID module to the controller.", "story_card": "Unlock doors like a secret agent!"},
+        {"name": "Access Programming", "content": "Program the lock to respond to RFID cards.", "story_card": "Only the right card opens the door."}
+      ]
+    },
+    {
+      "kit_id": "RX-214",
+      "order_ids": ["ORD-3401", "ORD-3402"],
+      "kit_name": "Weather Station",
+      "age_group": "12-16",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Sensor Array Setup", "content": "Install temperature and humidity sensors.", "story_card": "Your station predicts the weather for your city."},
+        {"name": "Data Display", "content": "Program the display to show weather data.", "story_card": "See the weather on your own screen!"}
+      ]
+    },
+    {
+      "kit_id": "RX-215",
+      "order_ids": ["ORD-3501", "ORD-3502"],
+      "kit_name": "Voice Assistant Speaker",
+      "age_group": "14-18",
+      "difficulty": "Advanced",
+      "stages": [
+        {"name": "Microphone Setup", "content": "Connect the microphone and test voice input.", "story_card": "Your speaker listens and responds!"},
+        {"name": "Assistant Programming", "content": "Program the speaker to answer questions.", "story_card": "Your kit is a smart home helper."}
+      ]
+    },
+    {
+      "kit_id": "RX-216",
+      "order_ids": ["ORD-3601", "ORD-3602"],
+      "kit_name": "Smart Dustbin",
+      "age_group": "10-14",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Lid Motor Setup", "content": "Install the motor to open the lid automatically.", "story_card": "The dustbin opens like magic when you approach!"},
+        {"name": "Sensor Logic", "content": "Wire up the proximity sensor.", "story_card": "The bin senses your hand and opens."}
+      ]
+    },
+    {
+      "kit_id": "RX-217",
+      "order_ids": ["ORD-3701", "ORD-3702"],
+      "kit_name": "Fire Alarm System",
+      "age_group": "12-16",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Smoke Sensor Setup", "content": "Install and test the smoke sensor.", "story_card": "Your alarm protects a treasure vault!"},
+        {"name": "Buzzer Circuit", "content": "Wire up the buzzer for alerts.", "story_card": "The alarm sounds when danger is near."}
+      ]
+    },
+    {
+      "kit_id": "RX-218",
+      "order_ids": ["ORD-3801", "ORD-3802"],
+      "kit_name": "Water Level Indicator",
+      "age_group": "10-14",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Sensor Rod Assembly", "content": "Assemble and place the water level rods.", "story_card": "Your system saves water in a smart home!"},
+        {"name": "LED Display", "content": "Connect LEDs to show water levels.", "story_card": "The tank glows with colorful lights."}
+      ]
+    },
+    {
+      "kit_id": "RX-219",
+      "order_ids": ["ORD-3901", "ORD-3902"],
+      "kit_name": "Automatic Street Light",
+      "age_group": "11-15",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "LDR Sensor Setup", "content": "Install the LDR to detect darkness.", "story_card": "Your street lights up as night falls."},
+        {"name": "Relay Wiring", "content": "Wire the relay to control the lamp.", "story_card": "The lamp switches on like city magic."}
+      ]
+    },
+    {
+      "kit_id": "RX-220",
+      "order_ids": ["ORD-4001", "ORD-4002"],
+      "kit_name": "Rain Alarm",
+      "age_group": "10-14",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Rain Sensor Placement", "content": "Place the rain sensor on the roof.", "story_card": "Your alarm warns of rain for a picnic!"},
+        {"name": "Alarm Circuit", "content": "Connect the alarm to the sensor.", "story_card": "The bell rings when rain is detected."}
+      ]
+    },
+    {
+      "kit_id": "RX-221",
+      "order_ids": ["ORD-4101", "ORD-4102"],
+      "kit_name": "Digital Dice",
+      "age_group": "12-16",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Button Circuit", "content": "Wire up the button to roll the dice.", "story_card": "Roll a digital dice for your board game!"},
+        {"name": "LED Display Logic", "content": "Program the LEDs to show numbers.", "story_card": "The dice lights up with every roll."}
+      ]
+    },
+    {
+      "kit_id": "RX-222",
+      "order_ids": ["ORD-4201", "ORD-4202"],
+      "kit_name": "Smart Fan Controller",
+      "age_group": "13-17",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Temperature Sensor Setup", "content": "Install the temperature sensor.", "story_card": "The fan cools the room automatically!"},
+        {"name": "Fan Speed Logic", "content": "Program the fan to change speed.", "story_card": "The fan speeds up as it gets hotter."}
+      ]
+    },
+    {
+      "kit_id": "RX-223",
+      "order_ids": ["ORD-4301", "ORD-4302"],
+      "kit_name": "Wireless Power Transfer",
+      "age_group": "14-18",
+      "difficulty": "Advanced",
+      "stages": [
+        {"name": "Coil Assembly", "content": "Wind and connect the coils.", "story_card": "Send power through the air like a wizard!"},
+        {"name": "Receiver Circuit", "content": "Build the receiver to light an LED.", "story_card": "The LED glows with invisible energy."}
+      ]
+    },
+    {
+      "kit_id": "RX-224",
+      "order_ids": ["ORD-4401", "ORD-4402"],
+      "kit_name": "Mini Windmill",
+      "age_group": "10-14",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Blade Assembly", "content": "Assemble the windmill blades.", "story_card": "Your windmill spins in the garden breeze!"},
+        {"name": "Generator Wiring", "content": "Connect the generator to light an LED.", "story_card": "The wind powers a tiny light."}
+      ]
+    },
+    {
+      "kit_id": "RX-225",
+      "order_ids": ["ORD-4501", "ORD-4502"],
+      "kit_name": "Smart Door Bell",
+      "age_group": "11-15",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Button and Buzzer", "content": "Wire up the button and buzzer.", "story_card": "The bell rings when a guest arrives!"},
+        {"name": "Name Plate Display", "content": "Add a name plate with LEDs.", "story_card": "Your name lights up at the door."}
+      ]
+    },
+    {
+      "kit_id": "RX-226",
+      "order_ids": ["ORD-4601", "ORD-4602"],
+      "kit_name": "Automatic Hand Sanitizer",
+      "age_group": "10-14",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Pump Motor Setup", "content": "Install the pump and connect the motor.", "story_card": "Sanitizer dispenses when you wave your hand!"},
+        {"name": "Sensor Logic", "content": "Wire up the IR sensor.", "story_card": "The sanitizer senses your hand and works automatically."}
+      ]
+    },
+    {
+      "kit_id": "RX-227",
+      "order_ids": ["ORD-4701", "ORD-4702"],
+      "kit_name": "Smart Traffic Light",
+      "age_group": "11-15",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "LED Wiring", "content": "Wire up the red, yellow, and green LEDs.", "story_card": "Control city traffic with your own lights!"},
+        {"name": "Timer Logic", "content": "Program the timer for light changes.", "story_card": "The lights change just like in a real city."}
+      ]
+    },
+    {
+      "kit_id": "RX-228",
+      "order_ids": ["ORD-4801", "ORD-4802"],
+      "kit_name": "Remote Control Boat",
+      "age_group": "12-16",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Hull Assembly", "content": "Assemble the boat hull and attach the motor.", "story_card": "Your boat sails across the pond!"},
+        {"name": "Remote Setup", "content": "Pair the remote and test controls.", "story_card": "Steer your boat like a captain."}
+      ]
+    },
+    {
+      "kit_id": "RX-229",
+      "order_ids": ["ORD-4901", "ORD-4902"],
+      "kit_name": "Digital Thermometer",
+      "age_group": "10-14",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Sensor Connection", "content": "Connect the temperature sensor to the display.", "story_card": "Measure the temperature in your room!"},
+        {"name": "Display Logic", "content": "Program the display to show readings.", "story_card": "See the numbers change as it gets warmer or cooler."}
+      ]
+    },
+    {
+      "kit_id": "RX-230",
+      "order_ids": ["ORD-5001", "ORD-5002"],
+      "kit_name": "Bluetooth Home Automation",
+      "age_group": "13-17",
+      "difficulty": "Advanced",
+      "stages": [
+        {"name": "Bluetooth Module Setup", "content": "Install and pair the Bluetooth module.", "story_card": "Control your home with your phone!"},
+        {"name": "Device Control Logic", "content": "Program the app to control lights and fans.", "story_card": "Your phone becomes a smart home remote."}
+      ]
+    },
+    {
+      "kit_id": "RX-231",
+      "order_ids": ["ORD-5101", "ORD-5102"],
+      "kit_name": "Obstacle Sensing Car",
+      "age_group": "10-14",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Sensor Mounting", "content": "Mount the obstacle sensors on the car.", "story_card": "Your car avoids obstacles like a pro!"},
+        {"name": "Movement Logic", "content": "Program the car to stop or turn.", "story_card": "The car navigates a tricky course."}
+      ]
+    },
+    {
+      "kit_id": "RX-232",
+      "order_ids": ["ORD-5201", "ORD-5202"],
+      "kit_name": "Mini Elevator",
+      "age_group": "11-15",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Pulley Setup", "content": "Assemble the pulley and motor.", "story_card": "Your elevator moves between floors!"},
+        {"name": "Button Logic", "content": "Wire up the buttons for up and down.", "story_card": "Press a button and watch it go!"}
+      ]
+    },
+    {
+      "kit_id": "RX-233",
+      "order_ids": ["ORD-5301", "ORD-5302"],
+      "kit_name": "Smart Alarm Clock",
+      "age_group": "12-16",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Time Display", "content": "Program the clock to show the time.", "story_card": "Wake up to your own invention!"},
+        {"name": "Alarm Logic", "content": "Set and test the alarm function.", "story_card": "The alarm rings to start your day."}
+      ]
+    },
+    {
+      "kit_id": "RX-234",
+      "order_ids": ["ORD-5401", "ORD-5402"],
+      "kit_name": "Wireless Doorbell",
+      "age_group": "10-14",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Transmitter Setup", "content": "Assemble and test the wireless transmitter.", "story_card": "Ring the bell from anywhere in the house!"},
+        {"name": "Receiver Logic", "content": "Wire up the receiver and buzzer.", "story_card": "The bell rings with a wireless signal."}
+      ]
+    },
+    {
+      "kit_id": "RX-235",
+      "order_ids": ["ORD-5501", "ORD-5502"],
+      "kit_name": "Light Intensity Meter",
+      "age_group": "11-15",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Sensor Calibration", "content": "Calibrate the light sensor for accuracy.", "story_card": "Measure sunlight in your room!"},
+        {"name": "Display Setup", "content": "Connect the display to show readings.", "story_card": "See the light level instantly."}
+      ]
+    },
+    {
+      "kit_id": "RX-236",
+      "order_ids": ["ORD-5601", "ORD-5602"],
+      "kit_name": "Automatic Curtain Opener",
+      "age_group": "13-17",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Motor Setup", "content": "Install the motor to open and close curtains.", "story_card": "Your curtains open with the sunrise!"},
+        {"name": "Light Sensor Logic", "content": "Program the sensor to detect sunlight.", "story_card": "The curtains move automatically when it's bright."}
+      ]
+    },
+    {
+      "kit_id": "RX-237",
+      "order_ids": ["ORD-5701", "ORD-5702"],
+      "kit_name": "Smart Pet Feeder",
+      "age_group": "10-14",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Feeder Assembly", "content": "Assemble the feeder and attach the motor.", "story_card": "Feed your pet automatically every day!"},
+        {"name": "Timer Logic", "content": "Program the timer for feeding times.", "story_card": "Your pet never misses a meal."}
+      ]
+    },
+    {
+      "kit_id": "RX-238",
+      "order_ids": ["ORD-5801", "ORD-5802"],
+      "kit_name": "Digital Safe Box",
+      "age_group": "12-16",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Keypad Setup", "content": "Install the keypad and connect to the lock.", "story_card": "Keep your treasures safe with a code!"},
+        {"name": "Lock Logic", "content": "Program the lock to open with the right code.", "story_card": "Only you can open the safe."}
+      ]
+    },
+    {
+      "kit_id": "RX-239",
+      "order_ids": ["ORD-5901", "ORD-5902"],
+      "kit_name": "Mini Fridge",
+      "age_group": "13-17",
+      "difficulty": "Advanced",
+      "stages": [
+        {"name": "Cooling Module Setup", "content": "Install the cooling module and fan.", "story_card": "Keep your snacks cool in your own fridge!"},
+        {"name": "Temperature Control", "content": "Program the fridge to maintain temperature.", "story_card": "Snacks stay fresh all day."}
+      ]
+    },
+    {
+      "kit_id": "RX-240",
+      "order_ids": ["ORD-6001", "ORD-6002"],
+      "kit_name": "Smart Plant Pot",
+      "age_group": "10-14",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Sensor Setup", "content": "Install the soil moisture sensor.", "story_card": "Your plant tells you when it needs water!"},
+        {"name": "Watering Logic", "content": "Program the pot to water the plant.", "story_card": "The plant gets a drink when thirsty."}
+      ]
+    },
+    {
+      "kit_id": "RX-241",
+      "order_ids": ["ORD-6101", "ORD-6102"],
+      "kit_name": "Wireless Charger",
+      "age_group": "14-18",
+      "difficulty": "Advanced",
+      "stages": [
+        {"name": "Coil Assembly", "content": "Wind and connect the charging coils.", "story_card": "Charge your phone wirelessly!"},
+        {"name": "Power Transfer Logic", "content": "Test the charger with a device.", "story_card": "The device charges with invisible energy."}
+      ]
+    },
+    {
+      "kit_id": "RX-242",
+      "order_ids": ["ORD-6201", "ORD-6202"],
+      "kit_name": "Smart Mirror",
+      "age_group": "13-17",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Display Setup", "content": "Install the display behind the mirror.", "story_card": "See the weather and time on your mirror!"},
+        {"name": "Sensor Logic", "content": "Add sensors for touch or gesture.", "story_card": "Control the mirror with a wave of your hand."}
+      ]
+    },
+    {
+      "kit_id": "RX-243",
+      "order_ids": ["ORD-6301", "ORD-6302"],
+      "kit_name": "Digital Notice Board",
+      "age_group": "12-16",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "LED Matrix Setup", "content": "Assemble and wire the LED matrix.", "story_card": "Display messages for your friends!"},
+        {"name": "Message Programming", "content": "Program the board to show messages.", "story_card": "Change the message anytime you want."}
+      ]
+    },
+    {
+      "kit_id": "RX-244",
+      "order_ids": ["ORD-6401", "ORD-6402"],
+      "kit_name": "Smart Watch",
+      "age_group": "14-18",
+      "difficulty": "Advanced",
+      "stages": [
+        {"name": "Display Assembly", "content": "Install the display and connect sensors.", "story_card": "Track your steps and time!"},
+        {"name": "Bluetooth Logic", "content": "Pair the watch with your phone.", "story_card": "Get notifications on your wrist."}
+      ]
+    },
+    {
+      "kit_id": "RX-245",
+      "order_ids": ["ORD-6501", "ORD-6502"],
+      "kit_name": "Mini CNC Machine",
+      "age_group": "13-17",
+      "difficulty": "Advanced",
+      "stages": [
+        {"name": "Frame Assembly", "content": "Assemble the CNC frame and attach motors.", "story_card": "Carve designs with your own machine!"},
+        {"name": "Programming Logic", "content": "Program the CNC to follow patterns.", "story_card": "Watch your machine create art!"}
+      ]
+    },
+    {
+      "kit_id": "RX-246",
+      "order_ids": ["ORD-6601", "ORD-6602"],
+      "kit_name": "Smart Bin",
+      "age_group": "10-14",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Sensor Setup", "content": "Install the proximity sensor.", "story_card": "The bin opens when you approach!"},
+        {"name": "Lid Motor Logic", "content": "Wire up the motor to open the lid.", "story_card": "The lid opens and closes automatically."}
+      ]
+    },
+    {
+      "kit_id": "RX-247",
+      "order_ids": ["ORD-6701", "ORD-6702"],
+      "kit_name": "Smart Light Switch",
+      "age_group": "11-15",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Switch Assembly", "content": "Assemble the smart switch and connect wires.", "story_card": "Control your room lights with a tap!"},
+        {"name": "App Control Logic", "content": "Pair the switch with your phone app.", "story_card": "Turn lights on and off from anywhere."}
+      ]
+    },
+    {
+      "kit_id": "RX-248",
+      "order_ids": ["ORD-6801", "ORD-6802"],
+      "kit_name": "Digital Rain Gauge",
+      "age_group": "12-16",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Sensor Setup", "content": "Install the rain sensor in the gauge.", "story_card": "Measure rainfall in your garden!"},
+        {"name": "Display Logic", "content": "Program the display to show rainfall.", "story_card": "See the rain data instantly."}
+      ]
+    },
+    {
+      "kit_id": "RX-249",
+      "order_ids": ["ORD-6901", "ORD-6902"],
+      "kit_name": "Smart Garage Opener",
+      "age_group": "13-17",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Motor Setup", "content": "Install the motor to open the garage door.", "story_card": "Open your garage with a remote!"},
+        {"name": "Remote Logic", "content": "Pair the opener with a remote control.", "story_card": "The door opens with a click."}
+      ]
+    },
+    {
+      "kit_id": "RX-250",
+      "order_ids": ["ORD-7001", "ORD-7002"],
+      "kit_name": "Digital Compass",
+      "age_group": "10-14",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Sensor Calibration", "content": "Calibrate the compass sensor.", "story_card": "Find your way like an explorer!"},
+        {"name": "Display Setup", "content": "Connect the display to show direction.", "story_card": "See north, south, east, and west instantly."}
+      ]
+    },
+    {
+      "kit_id": "RX-251",
+      "order_ids": ["ORD-7101", "ORD-7102"],
+      "kit_name": "Smart Fan",
+      "age_group": "11-15",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Fan Assembly", "content": "Assemble the fan and connect the motor.", "story_card": "Stay cool with your own smart fan!"},
+        {"name": "Remote Control Logic", "content": "Pair the fan with a remote.", "story_card": "Control the fan speed from your bed."}
+      ]
+    },
+    {
+      "kit_id": "RX-252",
+      "order_ids": ["ORD-7201", "ORD-7202"],
+      "kit_name": "Digital Barometer",
+      "age_group": "12-16",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Sensor Setup", "content": "Install the barometric sensor.", "story_card": "Measure air pressure like a scientist!"},
+        {"name": "Display Logic", "content": "Program the display to show pressure.", "story_card": "See the weather change in real time."}
+      ]
+    },
+    {
+      "kit_id": "RX-253",
+      "order_ids": ["ORD-7301", "ORD-7302"],
+      "kit_name": "Smart Sprinkler",
+      "age_group": "10-14",
+      "difficulty": "Beginner",
+      "stages": [
+        {"name": "Sprinkler Assembly", "content": "Assemble the sprinkler and connect the pump.", "story_card": "Water your garden automatically!"},
+        {"name": "Timer Logic", "content": "Program the timer for watering times.", "story_card": "The garden stays green and fresh."}
+      ]
+    },
+    {
+      "kit_id": "RX-254",
+      "order_ids": ["ORD-7401", "ORD-7402"],
+      "kit_name": "Digital Hygrometer",
+      "age_group": "12-16",
+      "difficulty": "Intermediate",
+      "stages": [
+        {"name": "Sensor Setup", "content": "Install the humidity sensor.", "story_card": "Measure humidity in your room!"},
+        {"name": "Display Logic", "content": "Program the display to show humidity.", "story_card": "See the air moisture instantly."}
+      ]
+    },
+    {
+      "kit_id": "RX-255",
+      "order_ids": ["ORD-7501", "ORD-7502"],
+      "kit_name": "Smart Thermostat",
+      "age_group": "13-17",
+      "difficulty": "Advanced",
+      "stages": [
+        {"name": "Sensor Calibration", "content": "Calibrate the temperature sensor.", "story_card": "Control your home's temperature!"},
+        {"name": "Control Logic", "content": "Program the thermostat to adjust heating/cooling.", "story_card": "Stay comfortable all year round."}
+      ]
+    },
+    {
+      "kit_id": "RX-256",
+      "order_ids": ["ORD-7601", "ORD-7602"],
+      "kit_name": "Digital Altimeter",
+      "age_group": "14-18",
+      "difficulty": "Advanced",
+      "stages": [
+        {"name": "Sensor Setup", "content": "Install the altitude sensor.", "story_card": "Measure how high you are above sea level!"},
+        {"name": "Display Logic", "content": "Program the display to show altitude.", "story_card": "See your elevation instantly."}
+      ]
+    }
+  }
+}
